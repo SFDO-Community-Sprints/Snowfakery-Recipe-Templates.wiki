@@ -4,7 +4,7 @@
 
 ***
 
-## Recipes Category
+# Recipes Category
 1. Salesforce
 2. NPSP
 3. EDA
@@ -12,5 +12,5 @@
 5. Outbound
 6. ...
 
-## Major Updates
+# Major Updates
 - __2021 August__ : Established a separate repository for Snokfaery recipes files and documentation.
