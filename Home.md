@@ -13,4 +13,4 @@
 6. ...
 
 # Major Updates
-- __2021 August__ : Established a separate repository for Snokfaery recipes files and documentation.
+- [__2021 August__](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates/wiki/2021_August) : Established a separate repository for Snowfakery recipes files and documentation.
