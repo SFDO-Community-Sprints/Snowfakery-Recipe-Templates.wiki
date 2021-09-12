@@ -10,6 +10,6 @@ Data Generation's Snowfakery Recipes and related documentation [diverged](https:
 4. Created issues to fix the bugs on recipes that failed the load-test.
 
 ## Forward
-1. Write a How-To-Test Snowfakery recipe documentation.
+1. Write a [How-To-Test Snowfakery recipe](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates/blob/jung-docs-update/docs/recipe_testing_instruction.md) documentation.
 2. Discuss naming convention and ways to deliever consistency.
 3. Discuss future recipes for other SObjects.
