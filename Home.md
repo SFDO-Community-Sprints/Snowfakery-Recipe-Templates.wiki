@@ -14,10 +14,10 @@
 
 # Recipe Contribution Stats
 
-Total: 30 recipe files
+Total: 33 recipe files
 * APAC: NOV 2021 = [ 3 New ] 
 * AMER: JUN 2021 = [ 4 New, 13 Updated ] 
-* AMER: FEB 2021 = [ 10 New ]
+* AMER: FEB 2021 = [ 13 New ]
 
 
 # Major Updates
