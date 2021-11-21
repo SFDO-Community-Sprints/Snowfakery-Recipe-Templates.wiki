@@ -6,11 +6,20 @@
 
 # Recipes Category
 1. Salesforce
-2. NPSP
-3. EDA
-4. PMM
-5. Outbound
-6. ...
+2. [Nonprofits Success Pack (NPSP)](https://github.com/SalesforceFoundation/NPSP)
+3. [Education Data Architecture (EDA)](https://github.com/SalesforceFoundation/EDA)
+4. [Program Management Module (PMM)](https://github.com/SalesforceFoundation/PMM)
+5. [Outbound Funds Module](https://github.com/SFDO-Community-Sprints/OutboundFundsModule)
+6. [OSC - MembershipSchemaAndBenefits](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits)
+
+# Recipe Contribution Stats
+
+Totals: 30 recipe files
+APAC: NOV 2021 = [ 3 New ] 
+AMER: JUN 2021 = [ 4 New, 13 Updated ] 
+AMER: FEB 2021 = [ 10 New ]
+
+
 
 # Major Updates
 - [__2021 August__](https://github.com/SFDO-Community-Sprints/Snowfakery-Recipe-Templates/wiki/2021-August) : Established a separate repository for Snowfakery recipes files and documentation.
